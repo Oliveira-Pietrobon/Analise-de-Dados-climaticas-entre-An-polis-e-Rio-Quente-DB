@@ -1,4 +1,3 @@
-# Analise-de-Dados-climaticas-entre-An-polis-e-Rio-Quente-DB
 
 # 🌦️ Análise Climática — Anápolis x Rio Quente (2010–2023)
 
